@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="PageStyle.css">
+    </head>
+
+    <body onload="OnLoad()">
+        <h1>Utilizzo del menu a tendina</h1>
+        <div>
+            <div id="flex-container">
+                <div id="sx-panel"></div>
+
+                <div id="center-panel">
+                    <label>Prodotti:</label>
+                    <br>
+                    <select id="sel1" size="4"></select> <br>
+                    <label>Prezzo:</label> <input type="text" id="tx1">
+                    <br><br>
+                    <label>Carrello:</label><br>
+                    <select id="sel2" size="4"></select>
+                    <br><br>
+                    <label id="lb1"></label> 
+                </div>
+
+                <div id="dx-panel">
+                    <button class="myBtn" onclick="Button1Click()">Aggiungi</button>   
+                    <button id="bt2" class="myBtn">Rimuovi</button> 
+                    <button id="bt3" class="myBtn">Visualizza</button> 
+                    <button id="bt4" class="myBtn">Modifica</button>         
+                </div>
+            </div>
+
+            <div id="footer" style="padding: 4px; display: flex; align-items: center;">
+                <img src="Img/Logo_Tambosi_1.png" height="50px">
+                <label id="lb-ora" style="padding-left: 4px;"></label>
+                <label style="padding-left: 4px;">ITE Tambosi - Trento</label>
+            </div>
+        </div>
+        
+        
+        <script src="renderer.js"></script>
+    </body>
+</html>
